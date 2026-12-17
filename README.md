@@ -16,15 +16,15 @@ Design and develop an Android Student Counter application that stores multiple s
 - IDE: **Android Studio**
 
 ## Setup Steps
-1. Clone or open the project in Android Studio.
+1. Clone or open the project in Android Studio (`https://github.com/Dawood-Razzaq/StudentCounterApp.git`).
 2. Obtain your `google-services.json` file from your Firebase Console.
 3. Place `google-services.json` inside the `app/` directory (`app/google-services.json`).
 4. Sync project with Gradle files.
 5. Run the app on an Android Emulator or physical device (requires Internet permission).
 
 ## Screenshots
-### Screen 1: Input & Save Student
-*[Placeholder for MainActivity Screenshot]*
+### Screen 1: Input Validation & Save Student
+![Screen 1](screenshots/screen1.png)
 
-### Screen 2: Student List
-*[Placeholder for StudentListActivity Screenshot]*
+### Screen 2: Student List (Sequential IDs)
+![Screen 2](screenshots/screen2.png)
