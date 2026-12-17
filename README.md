@@ -24,7 +24,7 @@ Design and develop an Android Student Counter application that stores multiple s
 
 ## Screenshots
 ### Screen 1: Input Validation & Save Student
-![Screen 1](screenshots/screen1.png)
+![Screen 1](screenshots/img%201.jpeg)
 
 ### Screen 2: Student List (Sequential IDs)
-![Screen 2](screenshots/screen2.png)
+![Screen 2](screenshots/img%202.jpeg)
